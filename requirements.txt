@@ -1,0 +1,6 @@
+pytubefix>=0.0.7
+opencv-python>=4.7.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+streamlit>=1.22.0
+matplotlib>=3.7.0
